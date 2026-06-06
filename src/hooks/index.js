@@ -1,0 +1,1 @@
+export { useMusicRecognition } from './useMusicRecognition';

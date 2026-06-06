@@ -1,0 +1,6 @@
+{
+  "appId": "com.sunofind.app",
+  "appName": "Sunofind",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
